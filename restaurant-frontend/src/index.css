@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #f5f0e6;
+  color: #1f2530;
+}
+
+.vintage-pattern {
+  background-image: 
+    radial-gradient(circle at 25px 25px, rgba(0, 0, 0, 0.05) 2px, transparent 2px),
+    radial-gradient(circle at 75px 75px, rgba(255, 215, 0, 0.1) 2px, transparent 2px);
+  background-size: 100px 100px;
+}
